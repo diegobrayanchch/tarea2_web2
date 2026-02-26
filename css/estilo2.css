@@ -1,0 +1,110 @@
+*{
+    padding: 0px;
+    margin: 5px;
+}
+body{
+    background-color: rgb(0, 21, 255);
+   
+    
+}
+.padre{
+    background-color: rgb(255, 0, 217);
+    
+    height: 450px;
+    width: auto;
+    padding: 7px;
+}
+.titulo{
+    background-color: greenyellow;
+}
+.menu{
+    background-color: orange;
+}
+.contenido{
+    background-color: beige;
+    width: auto;
+    height: 320px;
+}
+.pie{
+    background-color: rgb(98, 255, 0);
+}
+
+.c1{
+    background-color: red;
+    width: 50px;
+    height: 50px;
+    /*fixed cuando bajas o sibes se mantiene*/
+    position: fixed;
+    /*top: 50px;
+    left: 100px;*/
+    bottom: 50px;
+    right: 50px;
+}
+.c2{
+    background-color: yellow;
+    width: 50px;
+    height: 50px;
+    position: absolute;
+    top: 100px;
+    right: 100px;
+}
+.c3{
+    background-color: green;
+    width: 50px;
+    height: 50px;
+    /*relativo se mantiene en la caja padrre*/
+    position: relative;
+    top: 50px;
+
+}
+.c4{
+    background-color: cornflowerblue;
+    width: 50px;
+    height: 50px;
+    /*position: relative;
+    top: 0px;
+    left: 200px;*/
+
+    position: sticky;
+    top: 150px;
+}
+
+.c22{
+    background-color: rgb(0, 0, 0);
+    width: auto;
+    height: 40px;
+}
+
+.c5{
+    background-color: yellow;
+    width: 150px;
+    height: 150px;
+    position: absolute;
+    left: 50%;
+
+    
+
+}
+.ojo1{
+    background-color: black;
+    width: 50px;
+    height: 50px;
+    top: 15px;
+    position: absolute;
+}
+.ojo2{
+    background-color: black;
+      width: 50px;
+    height: 50px;
+    position: absolute;
+    top: 15px;
+    left: 90px;
+}
+.boca{
+    background-color: black;
+    width: 100px;
+    height: 40px;
+    position: absolute;
+    top: 90px;
+    left: 20px;
+}
